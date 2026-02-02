@@ -36,3 +36,4 @@ function startConfetti() {
         }, 5000);
     }, 200);
 }
+
