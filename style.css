@@ -1,0 +1,96 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    height: 100vh;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.card {
+    width: 520px;
+    height: 460px;
+    background: white;
+    border-radius: 50px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    z-index: 10;
+}
+
+h1 {
+    font-size: 22px;
+    margin-bottom: 40px;
+}
+
+.buttons {
+    display: flex;
+    gap: 120px;
+}
+
+button {
+    padding: 10px 22px;
+    font-size: 16px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#yesBtn {
+    background: #ff4d6d;
+    color: white;
+}
+
+#noBtn {
+    background: #adb5bd;
+    color: white;
+    position: relative;
+}
+
+.confetti {
+    position: fixed;
+    top: -10px;
+    font-size: 50px;
+    animation: fall linear infinite;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh) rotate(360deg);
+    }
+}
+
+.big{
+    font-size: 45px;
+    font-family:lobster two;
+}
+
+.bigtwo{
+    font-size: 110px;
+}
+
+.small{
+    font-size: 12px;
+}
+
+.valentine-img{
+    height: 240px;
+    width: 191px;
+}
+
+.mid{
+    font-size:65px;
+    font-family:lobster two;
+}
